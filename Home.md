@@ -1,6 +1,6 @@
 Welcome to the Final Project wiki!
-Milestone for my project:
 
+Milestone for my project:
 
 -1: create a my project create my first page of 
 
