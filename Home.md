@@ -2,9 +2,8 @@ Welcome to the Final Project wiki!
 
 Milestone for my project:
 
--1: create a my project create my first page of 
-
-2: begin to add color,backgrounds, pictures to this page
+-1.: create my project create my first page which is the home page 
+1.2: begin to add color,backgrounds, pictures to this page
 
 3: download bootstrap and other files that I’ll need for carousel
 
