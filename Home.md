@@ -1,4 +1,4 @@
-Welcome to the Final Project wiki!
+![wiki page](https://github.com/Eric82/FinalProject/wiki)Welcome to the Final Project wiki!
 
 Milestone for my project:
 
