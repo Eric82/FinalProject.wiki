@@ -1,4 +1,6 @@
-![wiki page](https://github.com/Eric82/FinalProject/wiki)Welcome to the Final Project wiki!
+
+
+Welcome to the Final Project wiki!
 
 Milestone for my project:
 
@@ -22,6 +24,8 @@ and contact me)
 9: begin to work on (about me) page
 
 10: type up my information that’s going to be on my page
+
+![Monkey](https://c1.staticflickr.com/9/8578/16706002022_a423368fce_b.jpg)
 
 11: begin on a carousel and pictures
 
