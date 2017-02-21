@@ -25,8 +25,6 @@ and contact me)
 
 10: type up my information that’s going to be on my page
 
-![Monkey](https://c1.staticflickr.com/9/8578/16706002022_a423368fce_b.jpg)
-
 11: begin on a carousel and pictures
 
 12: completed the (about me) page 
@@ -46,3 +44,8 @@ and contact me)
 -19: start (contact me) page begin to make the layout
 
 -20: complete and finalize fonts,color,pictures and have sections and borders for all pages that remain
+
+Week 1 I started on my page and begin to lay it out.
+
+Week 2 I begin to add words and stylize it.
+http://www.webmela.net/wp-content/uploads/2016/08/programmazione-e1471004315454.jpg
