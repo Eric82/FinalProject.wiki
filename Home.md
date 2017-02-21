@@ -49,3 +49,9 @@ Week 1 I started on my page and begin to lay it out.
 
 Week 2 I begin to add words and stylize it.
 http://www.webmela.net/wp-content/uploads/2016/08/programmazione-e1471004315454.jpg
+
+Week 3 I have continued to add more pictures and color and have downloaded bootstrap for my carousel.
+
+http://www.computergamedesign.org/wp-content/uploads/2011/12/computer-game-design.jpg
+
+black-and-white-rain.jpg
