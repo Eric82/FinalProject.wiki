@@ -55,3 +55,6 @@ Week 3 I have continued to add more pictures and color and have downloaded boots
 http://www.computergamedesign.org/wp-content/uploads/2011/12/computer-game-design.jpg
 
 black-and-white-rain.jpg
+
+Week 4 Date:3/7/17 ****
+I have finalize main page and organize my text and images the way I wanted it to look like, i have also put my bootstrap files in my project and have created my links to access my other pages.
