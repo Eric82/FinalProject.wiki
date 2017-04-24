@@ -58,3 +58,6 @@ black-and-white-rain.jpg
 
 Week 4 Date:3/7/17 ****
 I have finalize main page and organize my text and images the way I wanted it to look like, i have also put my bootstrap files in my project and have created my links to access my other pages.
+
+week 5 Date:4/24/17 ***
+I have decided to leave the drop down/hamburger menu and just have a regular nav bar. My second page has been started and am planning to finish it by the end of this week.
