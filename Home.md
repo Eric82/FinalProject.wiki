@@ -61,3 +61,4 @@ I have finalize main page and organize my text and images the way I wanted it to
 
 week 5 Date:4/24/17 ****
 I have decided to leave the drop down/hamburger menu and just have a regular nav bar. My second page has been started and am planning to finish it by the end of this week.
+![](https://github.com/Eric82/FinalProject/commit/0a2a8f854bc073e75e2a62adccaad8f4dbd31ddc#diff-0400ebd28f17c1ca51ef4cf87828ad94)
